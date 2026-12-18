@@ -1,0 +1,7 @@
+node_modules/
+dist/
+logs/
+.env
+.env.local
+database/local/users.json
+database/local/booking-requests.jsonl
