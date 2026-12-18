@@ -1,0 +1,10 @@
+{
+  "description": "Effortlessly create a tailored website by uploading a photo, extracting key details, and utilizing brand colors and online images for a cohesive design.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
